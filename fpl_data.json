@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T19:11:56.184Z",
+  "updatedAt": "2027-01-02T00:57:28.561Z",
   "leagueId": 1576349,
   "leagueName": "PIRUN_League_2027",
   "maxGW": 19,
@@ -22,7 +22,7 @@
     "16": 9,
     "17": 4,
     "18": 12,
-    "19": 1
+    "19": 12
   },
   "teams": [
     {
@@ -163,7 +163,7 @@
       "gw16": 66,
       "gw17": 62,
       "gw18": 54,
-      "gw19": 0
+      "gw19": 4
     },
     "3": {
       "gw1": 77,
@@ -184,7 +184,7 @@
       "gw16": 65,
       "gw17": 53,
       "gw18": 49,
-      "gw19": 0
+      "gw19": 4
     },
     "4": {
       "gw1": 56,
@@ -226,7 +226,7 @@
       "gw16": 67,
       "gw17": 85,
       "gw18": 76,
-      "gw19": 0
+      "gw19": 2
     },
     "6": {
       "gw1": 61,
@@ -247,7 +247,7 @@
       "gw16": 73,
       "gw17": 49,
       "gw18": 74,
-      "gw19": 0
+      "gw19": 2
     },
     "7": {
       "gw1": 64,
@@ -268,7 +268,7 @@
       "gw16": 53,
       "gw17": 78,
       "gw18": 57,
-      "gw19": 0
+      "gw19": 2
     },
     "8": {
       "gw1": 54,
@@ -289,7 +289,7 @@
       "gw16": 80,
       "gw17": 41,
       "gw18": 65,
-      "gw19": 0
+      "gw19": 4
     },
     "9": {
       "gw1": 54,
@@ -310,7 +310,7 @@
       "gw16": 89,
       "gw17": 63,
       "gw18": 50,
-      "gw19": 0
+      "gw19": -4
     },
     "10": {
       "gw1": 49,
@@ -331,7 +331,7 @@
       "gw16": 85,
       "gw17": 43,
       "gw18": 65,
-      "gw19": 0
+      "gw19": 2
     },
     "11": {
       "gw1": 57,
@@ -373,7 +373,7 @@
       "gw16": 82,
       "gw17": 45,
       "gw18": 97,
-      "gw19": 0
+      "gw19": 14
     },
     "13": {
       "gw1": 46,
@@ -394,7 +394,7 @@
       "gw16": 63,
       "gw17": 52,
       "gw18": 35,
-      "gw19": 0
+      "gw19": 1
     },
     "14": {
       "gw1": 41,
@@ -415,7 +415,7 @@
       "gw16": 67,
       "gw17": 74,
       "gw18": 72,
-      "gw19": 0
+      "gw19": 6
     },
     "15": {
       "gw1": 40,
@@ -2515,115 +2515,115 @@
     ],
     "19": [
       {
+        "amount": 20,
+        "slipUrl": "",
+        "status": "unpaid",
         "teamId": 1,
-        "status": "unpaid",
-        "amount": 20,
-        "slipUrl": "",
         "time": "-"
       },
       {
+        "amount": 20,
+        "slipUrl": "",
+        "status": "unpaid",
         "teamId": 2,
-        "status": "unpaid",
-        "amount": 20,
-        "slipUrl": "",
         "time": "-"
       },
       {
+        "amount": 20,
+        "slipUrl": "",
+        "status": "unpaid",
         "teamId": 3,
-        "status": "unpaid",
-        "amount": 20,
-        "slipUrl": "",
         "time": "-"
       },
       {
+        "amount": 20,
+        "slipUrl": "",
+        "status": "unpaid",
         "teamId": 4,
-        "status": "unpaid",
-        "amount": 20,
-        "slipUrl": "",
         "time": "-"
       },
       {
+        "amount": 20,
+        "slipUrl": "",
+        "status": "unpaid",
         "teamId": 5,
-        "status": "unpaid",
-        "amount": 20,
-        "slipUrl": "",
         "time": "-"
       },
       {
+        "amount": 20,
+        "slipUrl": "",
+        "status": "unpaid",
         "teamId": 6,
-        "status": "unpaid",
-        "amount": 20,
-        "slipUrl": "",
         "time": "-"
       },
       {
+        "amount": 20,
+        "slipUrl": "",
+        "status": "unpaid",
         "teamId": 7,
-        "status": "unpaid",
-        "amount": 20,
-        "slipUrl": "",
         "time": "-"
       },
       {
+        "amount": 20,
+        "slipUrl": "",
+        "status": "unpaid",
         "teamId": 8,
-        "status": "unpaid",
-        "amount": 20,
-        "slipUrl": "",
         "time": "-"
       },
       {
+        "amount": 20,
+        "slipUrl": "",
+        "status": "unpaid",
         "teamId": 9,
-        "status": "unpaid",
-        "amount": 20,
-        "slipUrl": "",
         "time": "-"
       },
       {
+        "amount": 20,
+        "slipUrl": "",
+        "status": "unpaid",
         "teamId": 10,
-        "status": "unpaid",
-        "amount": 20,
-        "slipUrl": "",
         "time": "-"
       },
       {
+        "amount": 20,
+        "slipUrl": "",
+        "status": "unpaid",
         "teamId": 11,
-        "status": "unpaid",
-        "amount": 20,
-        "slipUrl": "",
         "time": "-"
       },
       {
+        "amount": 20,
+        "slipUrl": "",
+        "status": "unpaid",
         "teamId": 12,
-        "status": "unpaid",
-        "amount": 20,
-        "slipUrl": "",
         "time": "-"
       },
       {
+        "amount": 20,
+        "slipUrl": "",
+        "status": "unpaid",
         "teamId": 13,
-        "status": "unpaid",
-        "amount": 20,
-        "slipUrl": "",
         "time": "-"
       },
       {
+        "amount": 20,
+        "slipUrl": "",
+        "status": "unpaid",
         "teamId": 14,
-        "status": "unpaid",
-        "amount": 20,
-        "slipUrl": "",
         "time": "-"
       },
       {
+        "amount": 20,
+        "slipUrl": "",
+        "status": "unpaid",
         "teamId": 15,
-        "status": "unpaid",
-        "amount": 20,
-        "slipUrl": "",
         "time": "-"
       },
       {
-        "teamId": 16,
-        "status": "unpaid",
         "amount": 20,
         "slipUrl": "",
+        "status": "unpaid",
+        "teamId": 16,
         "time": "-"
       }
     ],
@@ -2744,11 +2744,18 @@
   },
   "activityLogs": [
     {
-      "id": 1798830716184,
-      "time": "1 ม.ค. 2570 19:11 น.",
+      "id": 1798851448561,
+      "time": "2 ม.ค. 2570 00:57 น.",
       "icon": "⚡",
       "title": "ซิงค์คะแนนสด FPL สำเร็จ (ถึง GW19)",
       "detail": "ดึงคะแนนล่าสุดทั้ง 16 ทีม และบันทึกขึ้น Firebase เรียบร้อย"
+    },
+    {
+      "detail": "ดึงคะแนนล่าสุดทั้ง 16 ทีม และบันทึกขึ้น Firebase เรียบร้อย",
+      "icon": "⚡",
+      "id": 1798830716184,
+      "time": "1 ม.ค. 2570 19:11 น.",
+      "title": "ซิงค์คะแนนสด FPL สำเร็จ (ถึง GW19)"
     },
     {
       "detail": "ดึงคะแนนล่าสุดทั้ง 16 ทีม และบันทึกขึ้น Firebase เรียบร้อย",
@@ -2909,13 +2916,6 @@
       "icon": "⚡",
       "id": 1798221564213,
       "time": "25 ธ.ค. 2569 17:59 น.",
-      "title": "ซิงค์คะแนนสด FPL สำเร็จ (ถึง GW16)"
-    },
-    {
-      "detail": "ดึงคะแนนล่าสุดทั้ง 16 ทีม และบันทึกขึ้น Firebase เรียบร้อย",
-      "icon": "⚡",
-      "id": 1798197088644,
-      "time": "25 ธ.ค. 2569 11:11 น.",
       "title": "ซิงค์คะแนนสด FPL สำเร็จ (ถึง GW16)"
     }
   ]
